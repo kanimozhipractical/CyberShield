@@ -1,0 +1,233 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: #07111f;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* LOGIN */
+
+.login-container {
+    width: 90%;
+    max-width: 420px;
+    margin: 80px auto;
+    padding: 40px;
+    background: #102238;
+    border: 1px solid #1d3a56;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.login-icon {
+    font-size: 55px;
+    margin-bottom: 12px;
+}
+
+.login-container h1 {
+    color: #00d4ff;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #aabbd0;
+    margin-bottom: 30px;
+}
+
+.login-container form {
+    text-align: left;
+}
+
+.login-container label {
+    display: block;
+    margin: 17px 0 8px;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 13px;
+    background: #071525;
+    border: 1px solid #29445f;
+    border-radius: 7px;
+    color: white;
+    outline: none;
+}
+
+.login-container input:focus {
+    border-color: #00d4ff;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    background: #00c8ee;
+    color: #06111e;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 25px;
+    color: #00d4ff;
+    text-decoration: none;
+}
+
+/* DASHBOARD */
+
+.dashboard-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 0;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #29445f;
+}
+
+.dashboard-header h1 {
+    color: #00d4ff;
+}
+
+.dashboard-header p {
+    color: #aabbd0;
+}
+
+.logout-btn {
+    background: #00c8ee;
+    color: #06111e;
+    padding: 11px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.dashboard-content {
+    padding-top: 30px;
+}
+
+.stat-card {
+    display: inline-block;
+    min-width: 220px;
+    padding: 25px;
+    background: #102238;
+    border: 1px solid #1d3a56;
+    border-radius: 12px;
+}
+
+.stat-card h3 {
+    color: #aabbd0;
+    font-size: 15px;
+}
+
+.stat-card h2 {
+    color: #00d4ff;
+    font-size: 35px;
+    margin-top: 10px;
+}
+
+.messages-title {
+    margin: 35px 0 20px;
+}
+
+.message-card {
+    background: #102238;
+    border: 1px solid #1d3a56;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.message-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.message-header h3 {
+    color: #00d4ff;
+}
+
+.message-header span {
+    color: #8ca2b9;
+}
+
+.message-card p {
+    margin-bottom: 12px;
+    color: #c6d5e5;
+    overflow-wrap: anywhere;
+}
+
+.message-text {
+    background: #071525;
+    padding: 15px;
+    border-radius: 7px;
+    white-space: pre-wrap;
+}
+
+.delete-btn {
+    padding: 10px 18px;
+    margin-top: 10px;
+    background: #d94b5b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #f06473;
+}
+
+.empty-message {
+    padding: 35px;
+    text-align: center;
+    background: #102238;
+    border-radius: 10px;
+    color: #aabbd0;
+}
+
+.flash-message {
+    margin: 15px 0;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.flash-message.success {
+    color: #00e6a0;
+    background: #103b32;
+}
+
+.flash-message.error {
+    color: #ff7777;
+    background: #421e29;
+}
+
+@media (max-width: 600px) {
+    .dashboard-header {
+        align-items: flex-start;
+    }
+
+    .dashboard-container {
+        width: 92%;
+    }
+
+    .login-container {
+        padding: 28px;
+    }
+}
