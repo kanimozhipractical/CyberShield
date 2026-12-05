@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield Admin Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='admin.css') }}">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <header class="dashboard-header">
+            <div>
+                <h1>🛡️ CyberShield</h1>
+                <p>Admin Dashboard</p>
+            </div>
+
+            <a href="{{ url_for('admin_logout') }}"
+               class="logout-btn">Logout</a>
+        </header>
+
+        <div class="dashboard-content">
+
+            <div class="stat-card">
+                <h3>Total Messages</h3>
+                <h2>{{ total_messages }}</h2>
+            </div>
+
+            <h2 class="messages-title">Contact Messages</h2>
+
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% for category, message in messages %}
+                    <p class="flash-message {{ category }}">{{ message }}</p>
+                {% endfor %}
+            {% endwith %}
+
+            {% if contacts %}
+
+                {% for contact in contacts %}
+
+                    <div class="message-card">
+
+                        <div class="message-header">
+                            <h3>{{ contact.name }}</h3>
+                            <span>#{{ contact.id }}</span>
+                        </div>
+
+                        <p><strong>Email:</strong> {{ contact.email }}</p>
+                        <p><strong>Subject:</strong> {{ contact.subject }}</p>
+                        <p><strong>Message:</strong></p>
+                        <p class="message-text">{{ contact.message }}</p>
+
+                        <form method="POST"
+                              action="{{ url_for('delete_contact', contact_id=contact.id) }}"
+                              onsubmit="return confirm('Delete this message?');">
+
+                            <button type="submit" class="delete-btn">
+                                Delete Message
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                {% endfor %}
+
+            {% else %}
+
+                <div class="empty-message">
+                    <h3>No Messages Yet</h3>
+                    <p>Contact form messages will appear here.</p>
+                </div>
+
+            {% endif %}
+
+        </div>
+
+    </div>
+
+</body>
+</html>
