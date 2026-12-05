@@ -158,7 +158,6 @@ def admin_logout():
     session.clear()
     return redirect(url_for("admin_login"))
 
-
 if __name__ == "__main__":
     create_table()
     app.run(debug=True)
