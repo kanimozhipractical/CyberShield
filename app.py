@@ -1,4 +1,4 @@
-
+import os
 from flask import (
     Flask, render_template, request,
     redirect, url_for, flash, session
@@ -9,9 +9,10 @@ import sqlite3
 app = Flask(__name__)
 
 # Change these before deploying your project
-app.secret_key = "change-this-secret-key"
-ADMIN_USERNAME = "admin"
-ADMIN_PASSWORD = "Cyber@123"
+app.secret_key = os.environ.get("SECRET_KEY", "local-development-key")
+
+ADMIN_USERNAME = os.environ.get("ADMIN_USERNAME", "admin")
+ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "Cyber@123")
 
 DATABASE = "cybershield.db"
 
@@ -158,6 +159,8 @@ def admin_logout():
     session.clear()
     return redirect(url_for("admin_login"))
 
+# Create database table when the application starts
+create_table()
+
 if __name__ == "__main__":
-    create_table()
     app.run(debug=True)
