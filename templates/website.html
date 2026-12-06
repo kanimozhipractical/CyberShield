@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield | Cybersecurity Awareness</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            🛡 Cyber<span>Shield</span>
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#learn">Learn</a>
+            <a href="#tools">Security Tools</a>
+            <a href="#quiz">Quiz</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#learn" class="nav-btn">Get Started</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">YOUR DIGITAL SAFETY STARTS HERE</p>
+
+            <h1>
+                Stay Safe in the
+                <span>Digital World</span>
+            </h1>
+
+            <p>
+                Learn cybersecurity, identify online threats,
+                protect your personal information and build
+                safer digital habits with CyberShield.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#learn" class="primary-btn">Explore Learning</a>
+                <a href="#tools" class="secondary-btn">Explore Tools</a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <h2>24/7</h2>
+                    <p>Digital Awareness</p>
+                </div>
+                <div>
+                    <h2>100%</h2>
+                    <p>Learn & Practice</p>
+                </div>
+                <div>
+                    <h2>Safe</h2>
+                    <p>Online Habits</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="shield">
+                🛡️
+            </div>
+            <div class="security-text">
+                <h3>YOUR SECURITY</h3>
+                <p>Our Priority</p>
+                <span>● System Awareness Active</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Section -->
+    <section class="section" id="learn">
+        <div class="section-heading">
+            <p>BUILD YOUR KNOWLEDGE</p>
+            <h2>Learn Cybersecurity</h2>
+            <span>Understand common cyber threats and how to protect yourself.</span>
+        </div>
+
+        <div class="card-container">
+            <div class="info-card">
+                <div class="card-icon">🎣</div>
+                <h3>Phishing Awareness</h3>
+                <p>Learn how to identify fake emails, suspicious links and online scams.</p>
+                <a href="#tools">Learn More →</a>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">🔐</div>
+                <h3>Password Security</h3>
+                <p>Understand strong passwords, password safety and authentication.</p>
+                <a href="#tools">Learn More →</a>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">🦠</div>
+                <h3>Malware Awareness</h3>
+                <p>Discover malware, ransomware and ways to protect your devices.</p>
+                <a href="#tools">Learn More →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section class="section tools-section" id="tools">
+        <div class="section-heading">
+            <p>PRACTICAL SECURITY</p>
+            <h2>Explore Security Tools</h2>
+            <span>Practice basic cybersecurity checks.</span>
+        </div>
+
+        <div class="card-container">
+            <div class="info-card">
+                <div class="card-icon">🔗</div>
+                <h3>URL Safety Checker</h3>
+                <p>Check a URL for common suspicious patterns.</p>
+                <a href="#contact">Try Tool →</a>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">🔑</div>
+                <h3>Password Checker</h3>
+                <p>Test the strength of a password locally.</p>
+                <a href="#contact">Try Tool →</a>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">🧠</div>
+                <h3>Cyber Quiz</h3>
+                <p>Test your cybersecurity knowledge with questions.</p>
+                <a href="#quiz">Start Quiz →</a>
+            </div>
+
+<!-- Password Strength Checker -->
+<div class="info-card">
+    <div class="card-icon">🔐</div>
+    <h3>Password Strength Checker</h3>
+    <input type="password" id="passwordInput"
+           placeholder="Enter your password">
+    <button onclick="showPasswordStrength()">
+        Check Password
+    </button>
+    <p id="passwordResult"></p>
+</div>
+
+<!-- URL Safety Checker -->
+<div class="info-card">
+    <div class="card-icon">🌐</div>
+    <h3>URL Safety Checker</h3>
+    <input type="text" id="urlInput"
+           placeholder="Enter website URL">
+    <button onclick="checkURL()">Check URL</button>
+    <p id="urlResult"></p>
+</div>
+
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section class="quiz-section" id="quiz">
+        <p>TEST YOUR KNOWLEDGE</p>
+        <h2>Are You Cyber Smart?</h2>
+        <p>Take a quiz and improve your cybersecurity awareness.</p>
+        <a href="#contact" class="primary-btn">Start Learning</a>
+
+
+<div class="quiz-section" id="quiz">
+    <h2>Cybersecurity Quiz</h2>
+    <p id="question">Test your cybersecurity knowledge!</p>
+    <div id="options"></div>
+    <p id="quizResult"></p>
+    <button class="primary-btn" onclick="startQuiz()">
+        Start Quiz
+    </button>
+</div>
+
+    </section>
+
+    
+    
+<!-- CONTACT SECTION -->
+<section class="contact-section" id="contact">
+
+    <div class="contact-heading">
+        <p class="contact-tag">CONTACT US</p>
+        <h2>Get In <span>Touch</span></h2>
+        <p>
+            Have questions about cybersecurity?
+            Let's connect and make the digital world safer.
+        </p>
+    </div>
+
+    <div class="contact-container">
+
+        <!-- CONTACT INFORMATION -->
+        <div class="contact-info">
+
+            <h3>Let's Connect</h3>
+
+            <p>
+                Feel free to contact us for cybersecurity
+                awareness, project discussions and collaborations.
+            </p>
+
+            <div class="contact-detail">
+                <div class="contact-icon">📧</div>
+               <div>
+    <h4>Email Address</h4>
+    <a href="mailto:gkanimozhi981@gmail.com">
+        gkanimozhi981@gmail.com
+    </a>
+</div>
+                
+                    
+            </div>
+
+            <div class="contact-detail">
+                <div class="contact-icon">💼</div>
+                <div>
+                    <h4>LinkedIn</h4>
+                   <a href="https://www.linkedin.com/in/kanimozhi-mk779934"
+   target="_blank"
+   rel="noopener noreferrer">
+    Connect on LinkedIn
+</a>
+                </div>
+            </div>
+
+            <div class="contact-message">
+                <h4>Stay Cyber Safe!</h4>
+                <p>
+                    Think before you click.
+                    Stay alert. Stay protected.
+                </p>
+            </div>
+
+        </div>
+
+<!-- CONTACT FORM -->
+<div class="contact-form">
+
+    <h3>Send Us a Message</h3>
+
+    <form id="contactForm"
+          action="{{ url_for('contact') }}"
+          method="POST">
+
+        <div class="form-group">
+            <label for="contactName">Your Name</label>
+            <input type="text"
+                   id="contactName"
+                   name="name"
+                   placeholder="Enter your name"
+                   required>
+        </div>
+
+        <div class="form-group">
+            <label for="contactEmail">Your Email</label>
+            <input type="email"
+                   id="contactEmail"
+                   name="email"
+                   placeholder="Enter your email"
+                   required>
+        </div>
+
+        <div class="form-group">
+            <label for="contactSubject">Subject</label>
+            <input type="text"
+                   id="contactSubject"
+                   name="subject"
+                   placeholder="Enter subject"
+                   required>
+        </div>
+
+        <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage"
+                      name="message"
+                      rows="5"
+                      placeholder="Write your message..."
+                      required></textarea>
+        </div>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% for category, message in messages %}
+                <p class="flash-message {{ category }}">
+                    {{ message }}
+                </p>
+            {% endfor %}
+        {% endwith %}
+
+        <button type="submit" class="send-btn">
+            Send Message →
+        </button>
+
+    </form>
+
+</div>
+
+
+                
+
+    
+
+</section>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
